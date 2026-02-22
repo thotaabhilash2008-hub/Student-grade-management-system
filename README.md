@@ -15,3 +15,9 @@ Console-based Student Grade Management System in C implementing full CRUD operat
 bash
 gcc main.c -o student
 ./student
+
+
+##Demo
+
+![Program Demo]<img width="856" height="603" alt="image" src="https://github.com/user-attachments/assets/eff6626a-59cf-423e-8618-76da53b36555" />
+
